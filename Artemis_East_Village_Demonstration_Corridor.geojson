@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "name": "Artemis East Village Demonstration Corridor",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9832995739411, 40.7263759448725],
+          [-73.9809794490208, 40.7253910201808]
+        ]
+      },
+      "properties": {
+        "id": "ALIGNMENT-01",
+        "asset_type": "demonstration_sewer_alignment",
+        "corridor": "East 10th Street - Avenue A to Avenue B",
+        "neighborhood": "East Village, Manhattan, New York",
+        "coordinate_length_ft": 735.6,
+        "model_length_ft": 740,
+        "bearing_deg": 119.3,
+        "classification": "representative demonstration context",
+        "survey_control": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.9832995739411, 40.7263759448725]},
+      "properties": {"id": "MH-01", "asset_type": "model_manhole", "station": "0+00", "station_ft": 0, "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.98252619896766, 40.72604763664194]},
+      "properties": {"id": "MH-02", "asset_type": "model_manhole", "station": "2+47", "station_ft": 246.67, "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.98175282399423, 40.725719328411365]},
+      "properties": {"id": "MH-03", "asset_type": "model_manhole", "station": "4+93", "station_ft": 493.33, "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.9809794490208, 40.7253910201808]},
+      "properties": {"id": "MH-04", "asset_type": "model_manhole", "station": "7+40", "station_ft": 740, "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.98282187230753, 40.726211177154056]},
+      "properties": {"id": "CB-01", "asset_type": "model_catch_basin", "station": "1+48", "station_ft": 148, "offset": "diagrammatic", "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.98238520062249, 40.72594975777592]},
+      "properties": {"id": "CB-02", "asset_type": "model_catch_basin", "station": "2+96", "station_ft": 296, "offset": "diagrammatic", "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.9818938223394, 40.72581720727738]},
+      "properties": {"id": "CB-03", "asset_type": "model_catch_basin", "station": "4+44", "station_ft": 444, "offset": "diagrammatic", "survey_control": false}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [-73.98145715065436, 40.725555787899246]},
+      "properties": {"id": "CB-04", "asset_type": "model_catch_basin", "station": "5+92", "station_ft": 592, "offset": "diagrammatic", "survey_control": false}
+    }
+  ]
+}
